@@ -1,0 +1,4 @@
+[submodule "veckit"]
+	path = veckit
+	url = https://github.com/aristoteleo/veckit.git
+	ignore = dirty

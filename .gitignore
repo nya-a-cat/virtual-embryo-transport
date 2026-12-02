@@ -1,0 +1,26 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.venv/
+.uv-cache/
+.pytest_cache/
+
+# Competition data, predictions and generated artefacts never enter git
+*.h5ad
+data/
+out/
+submissions/
+*.ckpt
+*.pt
+*.pth
+
+# Colab sync bundle (contains the API token)
+.sync_bundle.py
+
+# Editor and operating-system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+results_colab/
